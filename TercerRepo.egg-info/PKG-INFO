@@ -1,0 +1,11 @@
+Metadata-Version: 2.4
+Name: TercerRepo
+Version: 0.1.0
+Summary: Un paquete pip simple de saludo
+Home-page: https://github.com/ReZaVal/TercerRepo
+Author: Renzo Zavala
+Author-email: renzo_377@hotmail.com
+Dynamic: author
+Dynamic: author-email
+Dynamic: home-page
+Dynamic: summary
